@@ -9,7 +9,7 @@ test('Oiko public product has actionable contact and original MANZO AI emblem',(
  assert.ok(html.includes('Contatti e servizi'));
  assert.ok(html.includes('class="oiko-contact-strip"'));
  assert.ok(html.includes('class="oiko-manzo-signature"'));
- assert.ok(html.includes('https://manzo8b.github.io/manzo-ai/it/'));
+ assert.ok(html.includes('https://marcelojfc.github.io/manzo-ai/it/'));
  assert.ok(existsSync('assets/manzo-ai-mark.svg'));
  assert.ok(css.includes('.oiko-contact-strip'));
  assert.ok(css.includes('.oiko-manzo-signature'));

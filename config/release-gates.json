@@ -34,8 +34,8 @@
       "status": "in_progress",
       "next_evidence": "16 frontend files, lockfile, 6 SQL migrations and independent builds verified. Remaining browser-based E2E on real hosted isolated Supabase and operator review.",
       "evidence": [
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40525363001",
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40525363048",
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40525363001",
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40525363048",
         "docs/FAMILY_PRIVATE_SOURCE_CUSTODY.md"
       ]
     },
@@ -62,8 +62,8 @@
       "status": "in_progress",
       "next_evidence": "6 migrations replayed successfully in disposable PostgreSQL and local Supabase Auth/REST. Still need separate hosted production project, routing/recovery and isolation E2E before launch.",
       "evidence": [
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40525363048",
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40524353402"
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40525363048",
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40524353402"
       ]
     },
     {
@@ -73,7 +73,7 @@
       "status": "in_progress",
       "next_evidence": "Local Supabase Auth and local Mailpit recovery email delivery passed. Production SMTP, full recovery password-change and compromised-password protection remain unverified.",
       "evidence": [
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40526380234"
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40526380234"
       ]
     },
     {
@@ -83,7 +83,7 @@
       "status": "in_progress",
       "next_evidence": "Synthetic PostgreSQL dump→restore verified with tables, RLS, RPC and tenant separation. Managed Supabase backups, RPO/RTO, recovery procedures and remote restore still not tested.",
       "evidence": [
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40526710632"
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40526710632"
       ]
     },
     {
@@ -101,8 +101,8 @@
       "status": "in_progress",
       "next_evidence": "2 separate families, 5 synthetic accounts, REST RLS, invitations, revocations and true concurrent payment race passed. Still need higher load and hosted-production HTTP E2E.",
       "evidence": [
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40525363048",
-        "https://github.com/manzo8b/oiko-family-private/actions/runs/40525888049"
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40525363048",
+        "https://github.com/marcelojfc/oiko-family-private/actions/runs/40525888049"
       ]
     },
     {
